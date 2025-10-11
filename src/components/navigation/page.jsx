@@ -6,10 +6,10 @@ import { usePathname } from 'next/navigation';
 
 export default function Navigation({ children }) {
   const navItems = [
-    { name: 'Order Online', url: '/order_online' },
-    { name: 'Reservation', url: '/reservation' },
-    { name: 'Contact', url: '/contact' },
-    { name: 'About', url: '/about' },
+    { name: 'Order Online', url: '#order' },
+    { name: 'Reservation', url: '#reservation' },
+    { name: 'Contact', url: '#contact' },
+    { name: 'About', url: '#about' },
   ];
 
   const [menuShow, setMenuShow] = useState(false);
@@ -34,7 +34,7 @@ export default function Navigation({ children }) {
   }, []);
 
   return (
-    <div className="container-fluid ">
+    <div className="container-fluid " >
       <header className={"fixed top-0 left-0 w-full z-50 bg-transparent backdrop-blur-md text-white px-6 py-4 "}>
         <nav className=" border-b border-gray-200 px-4 py-3 md:flex md:items-center md:justify-between">
           <div className="flex justify-between items-center w-full md:w-auto">
@@ -76,7 +76,10 @@ export default function Navigation({ children }) {
           </ul>
         </nav>
       </header>
-      {children}
+      <div className={'bg-yellow-700 h-40 md:hidden'}>
+      </div>
+      <main className={'mt-0'}>{children}</main>
+
     </div>
   );
 }

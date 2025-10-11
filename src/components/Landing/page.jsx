@@ -24,15 +24,25 @@ export default function Landing() {
   }, []);
 
   return (
-    <div className="bg-yellow-700 flex flex-col md:flex-row items-center justify-around w-full h-screen space-y-4 md:space-y-0 md:space-x-3 px-4 py-6">
-      <div className="flex flex-col items-center">
+    <div className="bg-yellow-700 flex flex-col items-center justify-center w-full h-screen space-y-6 px-4 py-6 text-white text-center">
+      <div className=" flex flex-col items-center">
         <img
           src={images[currentIndex]}
-          alt="aday restaurant"
-          className={`w-72 h-72 md:w-full md:h-150 object-cover rounded-3xl transition-opacity duration-500 ease-in-out ${
+          alt="Adey Restaurant"
+          className={`w-72 h-72 md:w-full md:h-96 object-cover rounded-3xl transition-opacity duration-500 ease-in-out ${
             fade ? 'opacity-100' : 'opacity-0'
           }`}
         />
+      </div>
+
+      <div className="max-w-3xl">
+        <h1 className="text-3xl font-bold font-serif mb-4">Welcome to Adey Restaurant</h1>
+        <p className="text-lg leading-relaxed">
+          Experience the warmth of Ethiopian hospitality at <span className="font-semibold">Adey Restaurant</span>,
+          where tradition meets taste. Named after the beloved <em>Adey Abeba</em> flower, our space is a tribute to
+          Ethiopia’s rich culture, vibrant flavors, and communal spirit. Whether you're savoring spicy wot with injera
+          or enjoying a peaceful coffee ceremony, every moment here is crafted to feel like home.
+        </p>
       </div>
     </div>
   );
