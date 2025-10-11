@@ -35,12 +35,12 @@ export default function Navigation({ children }) {
 
   return (
     <div className="container-fluid ">
-      <header>
-        <nav className="bg-gradient-to-bl from-blue-300 via-green-300 to-yellow-700  border-b border-gray-200 px-4 py-3 md:flex md:items-center md:justify-between">
+      <header className={"fixed top-0 left-0 w-full z-50 bg-transparent backdrop-blur-md text-white px-6 py-4 "}>
+        <nav className=" border-b border-gray-200 px-4 py-3 md:flex md:items-center md:justify-between">
           <div className="flex justify-between items-center w-full md:w-auto">
-            <div className="flex items-center space-x-3">
-              <Image src="/images/adayLogo.png" alt="Aday Logo" width={100} height={50} />
-              <h1 className="text-4xl font-semibold text-gray-800">Adey Restaurant</h1>
+            <div className="flex items-center space-x-3 ">
+              <Image src="/images/adayLogo.png" alt="Aday Logo" width={100} height={50} className="rounded-full" />
+              <h1 className="text-transparent bg-clip-text bg-gradient-to-br from-green-400 via-yellow-500 to-red-500 text-5xl font-bold">Adey Restaurant</h1>
             </div>
             <button
               onClick={showMenus}
